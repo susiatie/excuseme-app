@@ -1,4 +1,7 @@
-"""ExcuseMe: an App Store description written to /output/entry.txt."""
+"""ExcuseMe: an App Store description written to /output/entry.txt.
+
+Boss Mode is not responsible for the goose.
+"""
 
 from pathlib import Path
 
